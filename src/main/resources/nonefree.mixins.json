@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "net.nonefree.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "WorldMixin",
+    "GlintMixin",
+    "LightMixin",
+    "SkyMixin",
+    "WeatherMixin",
+    "ParticleMixin",
+    "ViewMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
